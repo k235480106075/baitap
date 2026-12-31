@@ -74,9 +74,11 @@ Viết kèm README.md: tên app, ý tưởng, chức năng,
 tác giả Nguyễn Văn Tuân, MSSV K235480106075, lớp [K59KTP.K01].
 ```
 
-**Ảnh minh chứng trao đổi với Claude:** Chưa có ảnh chụp màn hình Claude trong các tệp đã gửi. Cần bổ sung ảnh `images/01-y-tuong-prompt.png`.
+**Ảnh minh chứng trao đổi với Claude:** <img width="1920" height="1032" alt="01-y-tuong-prompt png" src="https://github.com/user-attachments/assets/d3d2b54b-2109-4dd8-88c4-91e4cb3bd21f" />
 
-**Ảnh minh chứng sinh code bằng Antigravity:** Chưa có ảnh chụp màn hình quá trình Antigravity sinh mã nguồn trong các tệp đã gửi. Cần bổ sung ảnh `images/02-sinh-code.png`.
+
+**Ảnh minh chứng sinh code bằng Antigravity:**<img width="1920" height="1032" alt="02-sinh-code png" src="https://github.com/user-attachments/assets/c1ac0ff6-daf3-415b-bc13-cf3d897b7175" />
+.
 
 ## 3. Sinh code, đưa dự án lên GitHub, tải về và biên dịch APK
 
