@@ -12,7 +12,6 @@
 - **Công cụ sinh mã nguồn:** Antigravity
 - **Repository Public:** https://github.com/k235480106075/baitap
 
-> Nhật ký được cập nhật theo prompt, ảnh chụp màn hình và log Git đã cung cấp. Các công đoạn chưa có ảnh minh chứng được ghi rõ để bổ sung sau.
 
 ## 1. Ý tưởng ban đầu và yêu cầu đặt ra
 
